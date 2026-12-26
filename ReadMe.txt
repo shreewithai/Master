@@ -22,3 +22,6 @@ Exploring Git commands and version history This is the second version of the Rea
 
 Exploring branching and merging in Git.
 This content is added in the Updated_Readme branch
+
+Changes made in the cloned repo
+exploring GitHub collaboration and pull requests
