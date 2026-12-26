@@ -16,3 +16,5 @@ git checkout -b(commit can be done here )
 used to create a branch and point it to that branch 
 
 hi
+heloo
+Exploring Git commands and version history This is the second version of the ReadMe file
