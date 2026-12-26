@@ -1,0 +1,18 @@
+Mlops and Dataops
+load the app
+git init
+git add
+git commit
+create branch 
+conflict-resolve
+
+
+Notes:
+git log --oneline: gives the commit history
+git log -1 --oneline:gives the latest 1 commit
+git switch-c(commit can't be done here):
+used to create a branch and switch it
+git checkout -b(commit can be done here )
+used to create a branch and point it to that branch 
+
+hi
